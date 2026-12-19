@@ -1,0 +1,2069 @@
+{
+  "gerado_em": "2026-12-19T12:00:47Z",
+  "fatos": [
+    {
+      "id": "theblock-20261218T211743Z-0692d212",
+      "titulo": "Binance lança perpétuos de ouro, prata e ações de chips com até 100x",
+      "blocos": {
+        "tema": "Exchanges · derivativos TradFi",
+        "o_que_aconteceu": [
+          "Quatro contratos novos, liquidados em USDC",
+          "Negociação 24/7 a partir de segunda-feira",
+          "TradFi já é 35% do volume de perpétuos da Binance"
+        ],
+        "por_que_importa": [
+          "Ativos tradicionais disputam volume e margem com cripto na Binance",
+          "Amplia o uso do USDC como garantia na maior exchange"
+        ],
+        "o_que_nao_sabemos": [
+          "Quanto do volume TradFi sai de contratos de cripto"
+        ],
+        "o_que_monitorar": [
+          "Volume e open interest dos novos contratos"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T16:16:29-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página e feed da fonte"
+      },
+      "deteccao": "2026-12-18T21:17:43Z",
+      "expectativa": null,
+      "rotulo": "ambigua",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.003512369027069973
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.04302652058139067
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.5253186926084341
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": 0.8517494890600608
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": 1.5792489237881568
+        }
+      ]
+    },
+    {
+      "id": "coindesk-20261218T191129Z-44e9bee6",
+      "titulo": "Bullish e Equiniti obtêm aval da SEC para converter ações em tokens em segundos",
+      "blocos": {
+        "tema": "Tokenização · ações digitais",
+        "o_que_aconteceu": [
+          "Equipe da SEC deu carta de não ação ao Digital Share Bridge",
+          "Conversão entre ação tradicional e digital em tempo real",
+          "Início previsto para o começo de 2027"
+        ],
+        "por_que_importa": [
+          "Aproxima o mercado de ações da infraestrutura cripto",
+          "Sinal de abertura da SEC a ativos tokenizados em blockchain"
+        ],
+        "o_que_nao_sabemos": [
+          "Quais blockchains e emissores vão aderir",
+          "Quais condições a SEC impôs na carta"
+        ],
+        "o_que_monitorar": [
+          "Conclusão da compra da Equiniti pela Bullish em 6 de janeiro"
+        ]
+      },
+      "fonte": "coindesk",
+      "nome_da_fonte": "CoinDesk",
+      "pais": "US",
+      "documento": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T19:09:13Z",
+        "precisao_segundos": 60,
+        "origem": "feed da fonte e data de publicação nos metadados da página"
+      },
+      "deteccao": "2026-12-18T19:11:29Z",
+      "expectativa": null,
+      "rotulo": "favoravel",
+      "ligacoes": [],
+      "fontes_que_relataram": 2,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.19489352796524528
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.23892987321020295
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.35556078759657606
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.39283907985837585
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -0.3089084218420246
+        }
+      ]
+    },
+    {
+      "id": "coindesk-20261218T190513Z-cf0a15c7",
+      "titulo": "Coinbase separa sua exchange e põe o ex-CEO da Deribit no comando",
+      "blocos": {
+        "tema": "Empresas · Coinbase",
+        "o_que_aconteceu": [
+          "Exchange sai da divisão institucional e vira unidade própria",
+          "Strijers passa a responder direto a Brian Armstrong",
+          "Dois executivos da área de EMEA deixaram a empresa"
+        ],
+        "por_que_importa": [
+          "Maior exchange dos EUA reorganiza a área que opera as negociações",
+          "Reflete a pressão de um ano de volume fraco sobre as exchanges, se confirmado"
+        ],
+        "o_que_nao_sabemos": [
+          "Se haverá novos cortes ou saídas de executivos",
+          "Se a Coinbase vai confirmar a mudança"
+        ],
+        "o_que_monitorar": [
+          "Anúncio oficial da Coinbase sobre a nova estrutura"
+        ]
+      },
+      "fonte": "coindesk",
+      "nome_da_fonte": "CoinDesk",
+      "pais": "US",
+      "documento": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [
+        {
+          "tipo": "origem_nao_identificada",
+          "texto": "A matéria se baseia em duas pessoas a par do assunto, não identificadas; a Coinbase não quis comentar e os executivos citados não responderam."
+        }
+      ],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T14:02:00-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação na página, P005, coincidente com os metadados e o feed da fonte"
+      },
+      "deteccao": "2026-12-18T19:05:13Z",
+      "expectativa": null,
+      "rotulo": "ambigua",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": 0.08428738942740654
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.04345386138873142
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.10634186179052652
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.16529936216718166
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -0.4170697248868316
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T180710Z-7704e299",
+      "titulo": "Justin Sun diz que a stablecoin USD1 não é segura, e Witkoff o chama de mentiroso",
+      "blocos": {
+        "tema": "Stablecoins · USD1 e World Liberty",
+        "o_que_aconteceu": [
+          "Sun diz que o emissor pode congelar ou confiscar USD1",
+          "Witkoff diz que a USD1 segue lastreada 1 para 1",
+          "Oferta de USD1 caiu cerca de 51% em dois meses"
+        ],
+        "por_que_importa": [
+          "Liquidez em stablecoins pode sair da USD1, se a dúvida crescer",
+          "Expõe o poder de congelamento dos emissores de stablecoins"
+        ],
+        "o_que_nao_sabemos": [
+          "Se houve congelamentos recentes de USD1",
+          "Se a briga afeta os resgates da stablecoin"
+        ],
+        "o_que_monitorar": [
+          "Oferta circulante e paridade da USD1 com o dólar"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T13:06:12-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página e feed da fonte"
+      },
+      "deteccao": "2026-12-18T18:07:10Z",
+      "expectativa": null,
+      "rotulo": "dependente_de_desdobramentos",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.28209514002215386
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.02792589166500381
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.1322116433514431
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.033816509438078235
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": 0.4485596348689614
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T165437Z-57d44931",
+      "titulo": "Ethereum restringe o upgrade Hegotá à proteção contra computação quântica",
+      "blocos": {
+        "tema": "Ethereum · segurança pós-quântica",
+        "o_que_aconteceu": [
+          "Propostas sem relação com segurança quântica saíram do upgrade",
+          "EIPs 7851 e 8151 permitem migrar contas de chaves vulneráveis",
+          "Conta padrão protegida dispensará carteira de contrato inteligente"
+        ],
+        "por_que_importa": [
+          "Segunda maior rede define rota contra quebra de assinaturas",
+          "Pode servir de comparação com o plano ainda aberto do Bitcoin"
+        ],
+        "o_que_nao_sabemos": [
+          "Data de ativação na rede principal",
+          "Se outros esquemas de assinatura do NIST serão incluídos"
+        ],
+        "o_que_monitorar": [
+          "Especificação final prevista para 29 de dezembro"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T11:53:55-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página e feed da fonte"
+      },
+      "deteccao": "2026-12-18T16:54:37Z",
+      "expectativa": null,
+      "rotulo": "dependente_de_desdobramentos",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.18068233895919272
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.5350302270150764
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.4646430537069479
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": 0.3273771020219307
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -0.20107488449706556
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T140042Z-2b72c786",
+      "titulo": "Bittensor adota assinaturas pós-quânticas e cria trava de emergência",
+      "blocos": {
+        "tema": "Cripto · segurança pós-quântica",
+        "o_que_aconteceu": [
+          "Validadores e chaves de governança usam ML-DSA",
+          "Migração das carteiras de TAO segue voluntária",
+          "Trava pode bloquear assinaturas antigas em minutos"
+        ],
+        "por_que_importa": [
+          "Mais uma rede age contra o risco quântico e de IA",
+          "Cofundador diz que o Bitcoin está mais preparado do que parece"
+        ],
+        "o_que_nao_sabemos": [
+          "Quanto TAO já está em carteiras pós-quânticas",
+          "Quem decide acionar a trava e com que critério formal"
+        ],
+        "o_que_monitorar": [
+          "Adesão dos detentores de TAO às chaves pós-quânticas"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T09:00:00-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página e feed da fonte"
+      },
+      "deteccao": "2026-12-18T14:00:42Z",
+      "expectativa": null,
+      "rotulo": "dependente_de_desdobramentos",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.12318483850988216
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.13316666704475957
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.24750397571693392
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": 1.510432145117635
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": 3.549901202583494
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T140042Z-f29b0b17",
+      "titulo": "Standard Chartered mantém visão otimista sobre a Arbitrum apesar da queda cripto",
+      "blocos": {
+        "tema": "Altcoins · Arbitrum",
+        "o_que_aconteceu": [
+          "Visão reafirmada em relatório da Arbitrum Foundation",
+          "DAO da Arbitrum ganhou US$ 7,4 milhões no 3º trimestre",
+          "Banco ainda prevê US$ 4 trilhões em ativos tokenizados até 2028"
+        ],
+        "por_que_importa": [
+          "Indica foco de grandes bancos em receita das redes",
+          "Se confirmado, sustenta a tese de tokenização no setor"
+        ],
+        "o_que_nao_sabemos": [
+          "Se a meta de US$ 10 por ARB até 2030 foi mantida",
+          "Dados de receita não foram auditados"
+        ],
+        "o_que_monitorar": []
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T09:00:00-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página e feed da fonte"
+      },
+      "deteccao": "2026-12-18T14:00:42Z",
+      "expectativa": null,
+      "rotulo": "neutra",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.12318483850988216
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.13316666704475957
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.250906871808354
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": 1.510432145117635
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": 3.549901202583494
+        }
+      ]
+    },
+    {
+      "id": "banco-da-russia-20261218T121248Z-0ea982b2",
+      "titulo": "Banco da Rússia mantém juros em 14% e diz que pode subir nas próximas reuniões",
+      "blocos": {
+        "tema": "Política monetária · Rússia",
+        "o_que_aconteceu": [
+          "Inflação anual em 7,8% em 14 de dezembro",
+          "Riscos de alta da inflação cresceram e predominam",
+          "Próxima reunião marcada para 12 de fevereiro de 2027"
+        ],
+        "por_que_importa": [
+          "Soma-se à onda de bancos centrais com viés de alta de juros",
+          "Juros mais altos no mundo reduzem o apetite por ativos de risco"
+        ],
+        "o_que_nao_sabemos": [
+          "Se haverá alta já em fevereiro"
+        ],
+        "o_que_monitorar": [
+          "Resumo da discussão dos juros, previsto para 30 de dezembro"
+        ]
+      },
+      "fonte": "banco-da-russia",
+      "nome_da_fonte": "Banco da Rússia",
+      "pais": "RU",
+      "documento": "https://www.cbr.ru/press/PR/?file=18122026_133000key.htm",
+      "nivel_de_origem": "fonte_primaria",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T13:30:00+03:00",
+        "precisao_segundos": 60,
+        "origem": "texto, P014, e horário de publicação previsto no comunicado; coincide com o feed da fonte"
+      },
+      "deteccao": "2026-12-18T12:12:48Z",
+      "expectativa": null,
+      "rotulo": "neutra",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": 0.01152190857025559
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.4823387215199926
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.7520869339297631
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": 0.5069639770917345
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -0.16785839348447684
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": 5.956374891276117
+        }
+      ]
+    },
+    {
+      "id": "banxico-20261218T121234Z-5dfc6407",
+      "titulo": "Banco do México mantém juros em 6,25% e prevê taxa parada por bastante tempo",
+      "blocos": {
+        "tema": "Política monetária · Banxico",
+        "o_que_aconteceu": [
+          "Decisão por 4 votos a 1, com um voto por alta",
+          "Inflação cheia subiu para 3,88% em novembro",
+          "Comunicado cita a alta de juros do Fed em dezembro"
+        ],
+        "por_que_importa": [
+          "Mais um banco central sinaliza juros altos por mais tempo",
+          "Liquidez global segue apertada, com dólar forte"
+        ],
+        "o_que_nao_sabemos": [
+          "Quanto do mercado já esperava a manutenção"
+        ],
+        "o_que_monitorar": []
+      },
+      "fonte": "banxico",
+      "nome_da_fonte": "Banxico",
+      "pais": "MX",
+      "documento": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf",
+      "nivel_de_origem": "fonte_primaria",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-17T00:00:00-06:00",
+        "precisao_segundos": 86400,
+        "origem": "data do comunicado no texto, P001"
+      },
+      "deteccao": "2026-12-18T12:12:34Z",
+      "expectativa": null,
+      "rotulo": "neutra",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "24h",
+          "variacao_pct": -0.6179233251638494
+        }
+      ]
+    },
+    {
+      "id": "banco-do-japao-20261218T121226Z-888ab1ef",
+      "titulo": "Banco do Japão sobe os juros para 1,5% e sinaliza novas altas",
+      "blocos": {
+        "tema": "Política monetária · Banco do Japão",
+        "o_que_aconteceu": [
+          "Taxa básica japonesa sobe de 1,25% para 1,5%",
+          "Banco do Japão diz que vai continuar subindo os juros",
+          "Vê risco de a inflação subjacente superar a meta de 2%"
+        ],
+        "por_que_importa": [
+          "Juros mais altos no Japão encarecem o iene como funding",
+          "Desmonte de carry trade pode reduzir liquidez de risco global"
+        ],
+        "o_que_nao_sabemos": [
+          "Ritmo e momento das próximas altas"
+        ],
+        "o_que_monitorar": [
+          "Comportamento do iene e do carry trade após a decisão"
+        ]
+      },
+      "fonte": "banco-do-japao",
+      "nome_da_fonte": "Banco do Japão",
+      "pais": "JP",
+      "documento": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "nivel_de_origem": "fonte_primaria",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T02:53:00Z",
+        "precisao_segundos": 60,
+        "origem": "feed da fonte"
+      },
+      "deteccao": "2026-12-18T12:12:26Z",
+      "expectativa": null,
+      "rotulo": "desfavoravel",
+      "ligacoes": [
+        {
+          "tipo": "confirmacao",
+          "fato": "coindesk-20261218T121216Z-4c2206c8",
+          "titulo": "Banco do Japão sobe juros para 1,5%, o maior nível em 31 anos",
+          "primeira_aparicao": "2026-12-18T07:52:10Z"
+        }
+      ],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": 0.07193727069993994
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.019557945471537774
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.16343248687145095
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": 0.6319239623048922
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": 0.9488975613265448
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": 5.1507085821164145
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T121223Z-a5b58999",
+      "titulo": "Binance vai migrar carteiras frias até março e reserva US$ 10 milhões contra risco quântico",
+      "blocos": {
+        "tema": "Exchanges · risco quântico",
+        "o_que_aconteceu": [
+          "Upgrades de infraestrutura até o fim de janeiro",
+          "Carteiras frias com bitcoin irão para endereços de uso único",
+          "57 projetos listados aceitaram cooperar"
+        ],
+        "por_que_importa": [
+          "Reduz a parcela de BTC com chave pública exposta, se cumprido",
+          "Grandes transferências on-chain da Binance não indicarão venda"
+        ],
+        "o_que_nao_sabemos": [
+          "Quanto BTC ainda está em endereços reutilizados",
+          "Qual esquema de assinatura o Bitcoin vai adotar"
+        ],
+        "o_que_monitorar": [
+          "Atualização da prova de reservas ao fim da migração"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-17T14:08:48-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página, confirmada pelo feed da fonte"
+      },
+      "deteccao": "2026-12-18T12:12:23Z",
+      "expectativa": null,
+      "rotulo": "dependente_de_desdobramentos",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.1034430522192764
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.2404293535891222
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.5719665000324725
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.8725572940336268
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -1.5548919041745155
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": -0.7924863121902548
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T121223Z-899c9d26",
+      "titulo": "JPMorgan vê posicionamento em bitcoin no nível mais baixista já registrado",
+      "blocos": {
+        "tema": "Mercado · posicionamento e risco quântico",
+        "o_que_aconteceu": [
+          "Vendas a descoberto no IBIT batem recorde",
+          "Posições nos futuros da CME caem no ritmo mais forte já visto",
+          "Indicador de momentum do banco fica abaixo de -2, mínima histórica"
+        ],
+        "por_que_importa": [
+          "Posições vendidas tão concentradas podem ser desfeitas, se o medo diminuir",
+          "Consenso sobre assinaturas pós-quânticas pode reduzir o desconto de risco"
+        ],
+        "o_que_nao_sabemos": [
+          "Os números exatos do relatório",
+          "Se o posicionamento mudou depois do início de dezembro"
+        ],
+        "o_que_monitorar": [
+          "Propostas de assinaturas pós-quânticas até o fim de janeiro"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-17T15:22:00-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página, igual ao feed da fonte e ao texto, P004"
+      },
+      "deteccao": "2026-12-18T12:12:23Z",
+      "expectativa": null,
+      "rotulo": "dependente_de_desdobramentos",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.12294948662625592
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.11666106491169392
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.10646948489152486
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.4464779417345244
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -1.6115706959548004
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": -1.051467479101842
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T121223Z-af3e72a4",
+      "titulo": "Coinbase muda de estratégia e passa a focar em finanças para agentes de IA",
+      "blocos": {
+        "tema": "Empresas · Coinbase e IA",
+        "o_que_aconteceu": [
+          "Anúncio feito por Brian Armstrong em post no X",
+          "Agentes de IA poderão operar contas na Coinbase",
+          "Recursos para agentes já existem desde junho"
+        ],
+        "por_que_importa": [
+          "Maior corretora dos EUA desloca o foco para além do cripto",
+          "Agentes de IA podem virar novo canal de uso de cripto"
+        ],
+        "o_que_nao_sabemos": [
+          "Prazos e produtos concretos da nova estratégia",
+          "Efeito sobre as operações de negociação de cripto"
+        ],
+        "o_que_monitorar": [
+          "Lançamentos da Coinbase ligados a agentes de IA"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-17T21:36:49-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página"
+      },
+      "deteccao": "2026-12-18T12:12:23Z",
+      "expectativa": null,
+      "rotulo": "ambigua",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": 0.21044102587186583
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.15372323066362714
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.4062524617098662
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": 0.4422637602547797
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": 0.6959183443805417
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": 5.535386727585778
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T121223Z-13eaa53e",
+      "titulo": "FBI alerta que hackers norte-coreanos usaram empresa falsa para roubar cripto",
+      "blocos": {
+        "tema": "Segurança · hackers norte-coreanos",
+        "o_que_aconteceu": [
+          "Falsa empresa CITA Lab recrutava funcionários de empresas cripto",
+          "Testes técnicos escondiam malware para roubar credenciais",
+          "Infraestrutura saiu do ar em outubro"
+        ],
+        "por_que_importa": [
+          "Expõe uma via de ataque a custódias de empresas cripto",
+          "Roubos ligados ao grupo somam quase US$ 8 bilhões no ano"
+        ],
+        "o_que_nao_sabemos": [
+          "Quantas empresas foram comprometidas e quanto foi roubado",
+          "Se há invasões ainda não descobertas"
+        ],
+        "o_que_monitorar": [
+          "Empresas cripto que revelarem invasões ligadas à campanha"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T04:19:56-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página e feed da fonte"
+      },
+      "deteccao": "2026-12-18T12:12:23Z",
+      "expectativa": null,
+      "rotulo": "desfavoravel",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.003138380147504894
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.11813759555245884
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.29007599363357617
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.6929095025667409
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -1.4678652289896732
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": 5.370216772400194
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T121223Z-69a60d99",
+      "titulo": "US$ 92 milhões em bitcoins parados há mais de uma década foram movimentados",
+      "blocos": {
+        "tema": "On-chain · moedas antigas",
+        "o_que_aconteceu": [
+          "2.037,79 BTC saíram de quatro endereços em oito horas",
+          "O mais antigo guardava 500 BTC desde maio de 2011",
+          "Os quatro receberam avisos de reivindicação em 2025"
+        ],
+        "por_que_importa": [
+          "Oferta nova pode chegar ao mercado, se forem vendidos",
+          "Soma-se ao debate sobre a segurança de carteiras antigas"
+        ],
+        "o_que_nao_sabemos": [
+          "Se há intenção de venda",
+          "Se os endereços têm o mesmo dono"
+        ],
+        "o_que_monitorar": [
+          "Destino dos BTC, como transferências para exchanges"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T05:42:08-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página, igual ao horário do item no feed da fonte"
+      },
+      "deteccao": "2026-12-18T12:12:23Z",
+      "expectativa": null,
+      "rotulo": "dependente_de_desdobramentos",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": 0.3774433722473436
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.3614728839102854
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.4503227838135615
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": 0.008772521762612229
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": 0.06410688980362789
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": 5.802460804822629
+        }
+      ]
+    },
+    {
+      "id": "theblock-20261218T121223Z-cb7e5a37",
+      "titulo": "Partidos do governo do Japão propõem liberar a circulação de stablecoins em iene",
+      "blocos": {
+        "tema": "Regulação · stablecoins no Japão",
+        "o_que_aconteceu": [
+          "Fim do aviso ao fisco a cada troca de titular",
+          "Valeria para eventos a partir de 1º de janeiro de 2027",
+          "Fundos cripto ficariam fora do NISA de crescimento"
+        ],
+        "por_que_importa": [
+          "Stablecoins em iene podem circular livremente onchain",
+          "Fundos de cripto perdem acesso à conta isenta do NISA"
+        ],
+        "o_que_nao_sabemos": [
+          "Se a Dieta aprova os projetos em 2027",
+          "Quando os emissores abririam as stablecoins à rede"
+        ],
+        "o_que_monitorar": [
+          "Envio dos projetos à sessão ordinária da Dieta de 2027"
+        ]
+      },
+      "fonte": "theblock",
+      "nome_da_fonte": "The Block",
+      "pais": "US",
+      "documento": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T06:17:06-05:00",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página"
+      },
+      "deteccao": "2026-12-18T12:12:23Z",
+      "expectativa": null,
+      "rotulo": "mista",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": 0.006505436526005326
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.2070523418449821
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.1442412305593943
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.14042769880276973
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": 0.950915359784288
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": 5.830441405084552
+        }
+      ]
+    },
+    {
+      "id": "coindesk-20261218T121216Z-168b3903",
+      "titulo": "Base, da Coinbase, cria grupo de 33 empresas contra ameaças quânticas",
+      "blocos": {
+        "tema": "Tecnologia · risco quântico",
+        "o_que_aconteceu": [
+          "Aave, Uniswap, Ledger, Phantom e Fireblocks entre os membros",
+          "Trabalho do grupo começa em janeiro e a adesão é voluntária",
+          "Contas resistentes a quântica previstas para o 1º trimestre de 2027"
+        ],
+        "por_que_importa": [
+          "Mais uma rede cripto define prazo para a defesa quântica",
+          "Aumenta a comparação com o plano ainda em rascunho do Bitcoin"
+        ],
+        "o_que_nao_sabemos": [
+          "Quantos membros vão aderir às novas contas a tempo",
+          "Como será a migração das contas existentes"
+        ],
+        "o_que_monitorar": [
+          "Testes das novas assinaturas na rede de teste da Base"
+        ]
+      },
+      "fonte": "coindesk",
+      "nome_da_fonte": "CoinDesk",
+      "pais": "US",
+      "documento": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-17T18:00:00Z",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página e feed da fonte"
+      },
+      "deteccao": "2026-12-18T12:12:16Z",
+      "expectativa": null,
+      "rotulo": "dependente_de_desdobramentos",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.01751056038118426
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.3668570489733458
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.14073302232273657
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.1655936944688352
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -0.6189226465590725
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": -1.3560956206304708
+        }
+      ]
+    },
+    {
+      "id": "coindesk-20261218T121216Z-f3092ed9",
+      "titulo": "UBS lança fundo para administrar as reservas de emissores de stablecoins",
+      "blocos": {
+        "tema": "Stablecoins · reservas e tokenização",
+        "o_que_aconteceu": [
+          "Fundo UBS Liquid Reserves Fund já lançado",
+          "Cotas tokenizadas previstas para o início de 2027",
+          "Gestora administra US$ 2,23 trilhões"
+        ],
+        "por_que_importa": [
+          "Grandes gestoras disputam a guarda das reservas de stablecoins",
+          "Prepara a infraestrutura para o GENIUS Act, em vigor em janeiro"
+        ],
+        "o_que_nao_sabemos": [
+          "Quanto o fundo já captou",
+          "Quais emissores de stablecoins vão usá-lo"
+        ],
+        "o_que_monitorar": [
+          "Lançamento da classe de cotas tokenizadas"
+        ]
+      },
+      "fonte": "coindesk",
+      "nome_da_fonte": "CoinDesk",
+      "pais": "US",
+      "documento": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-17T20:44:33Z",
+        "precisao_segundos": 1,
+        "origem": "data de publicação nos metadados da página e feed da fonte"
+      },
+      "deteccao": "2026-12-18T12:12:16Z",
+      "expectativa": null,
+      "rotulo": "favoravel",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.04401398907671883
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.11773200033822206
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.18256048671232428
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.6090408636281741
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -1.9190532872812585
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": -1.3015565341260138
+        }
+      ]
+    },
+    {
+      "id": "coindesk-20261218T121216Z-5a01b2e7",
+      "titulo": "Block, dona do Cash App, paga US$ 964 milhões em acordo por falhas antilavagem",
+      "blocos": {
+        "tema": "Regulação · antilavagem",
+        "o_que_aconteceu": [
+          "Acordo de três anos com o DOJ suspende o processo",
+          "Serviços de bitcoin do Cash App usados para lavar dinheiro",
+          "Block diz que segue reforçando os controles"
+        ],
+        "por_que_importa": [
+          "Cash App é grande porta de entrada de varejo no bitcoin",
+          "Controles mais rígidos podem limitar compras e P2P de BTC"
+        ],
+        "o_que_nao_sabemos": [
+          "Que mudanças concretas valerão para os serviços de BTC",
+          "Se há outras investigações em curso contra a Block"
+        ],
+        "o_que_monitorar": [
+          "Texto do acordo e novas exigências ao Cash App"
+        ]
+      },
+      "fonte": "coindesk",
+      "nome_da_fonte": "CoinDesk",
+      "pais": "US",
+      "documento": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-17T21:47:02Z",
+        "precisao_segundos": 60,
+        "origem": "feed da fonte e data de publicação nos metadados da página"
+      },
+      "deteccao": "2026-12-18T12:12:16Z",
+      "expectativa": null,
+      "rotulo": "mista",
+      "ligacoes": [],
+      "fontes_que_relataram": 2,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.0417742753142436
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": -0.11553198016593937
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.16470378340038838
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.429926916775647
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -1.347437953234576
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": -0.5672163320010637
+        }
+      ]
+    },
+    {
+      "id": "coindesk-20261218T121216Z-fc80c4bc",
+      "titulo": "Desenvolvedores do Bitcoin propõem o Waystone contra computadores quânticos",
+      "blocos": {
+        "tema": "Protocolo · segurança quântica",
+        "o_que_aconteceu": [
+          "Adota as assinaturas P-521 Schnorr e SHRINCS",
+          "secp256k1 vira só um complemento opcional",
+          "Retira o tripwire que congelaria gastos por soft fork"
+        ],
+        "por_que_importa": [
+          "Primeiro caminho concreto contra o risco quântico no Bitcoin",
+          "Pode reduzir o desconto de risco quântico, se ganhar consenso"
+        ],
+        "o_que_nao_sabemos": [
+          "Se terá apoio amplo dos desenvolvedores e da rede",
+          "Prazo para virar BIP ou chegar à rede"
+        ],
+        "o_que_monitorar": [
+          "Reação da comunidade e formalização como BIP"
+        ]
+      },
+      "fonte": "coindesk",
+      "nome_da_fonte": "CoinDesk",
+      "pais": "US",
+      "documento": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T05:30:56Z",
+        "precisao_segundos": 1,
+        "origem": "feed da fonte e data de publicação nos metadados da página"
+      },
+      "deteccao": "2026-12-18T12:12:16Z",
+      "expectativa": null,
+      "rotulo": "dependente_de_desdobramentos",
+      "ligacoes": [],
+      "fontes_que_relataram": 2,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": 0.4049365404666716
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.6676284471290428
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": 0.69009995325926
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": 0.8838043361018233
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": 0.400217524179336
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": 5.5118110236220375
+        }
+      ]
+    },
+    {
+      "id": "coindesk-20261218T121216Z-4c2206c8",
+      "titulo": "Banco do Japão sobe juros para 1,5%, o maior nível em 31 anos",
+      "blocos": {
+        "tema": "Política monetária · Banco do Japão",
+        "o_que_aconteceu": [
+          "Alta de 0,25 ponto percentual na taxa básica",
+          "Terceira alta do ano, somando 0,75 ponto",
+          "Iene se fortaleceu depois da decisão"
+        ],
+        "por_que_importa": [
+          "Juro mais alto no Japão encarece o capital e aperta a liquidez global",
+          "Soma-se às altas do Fed e do BCE no aperto global"
+        ],
+        "o_que_nao_sabemos": [
+          "Se o Banco do Japão sinalizou novas altas",
+          "Quanto da decisão já era esperado pelo mercado"
+        ],
+        "o_que_monitorar": [
+          "Comunicado e entrevista do Banco do Japão sobre os próximos passos"
+        ]
+      },
+      "fonte": "coindesk",
+      "nome_da_fonte": "CoinDesk",
+      "pais": "US",
+      "documento": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "nivel_de_origem": "fonte_vigiada_que_relata",
+      "avisos": [],
+      "primeira_aparicao": {
+        "instante": "2026-12-18T07:52:10Z",
+        "precisao_segundos": 60,
+        "origem": "data de publicação nos metadados da página e feed da fonte"
+      },
+      "deteccao": "2026-12-18T12:12:16Z",
+      "expectativa": null,
+      "rotulo": "desfavoravel",
+      "ligacoes": [],
+      "fontes_que_relataram": 1,
+      "mercado": [
+        {
+          "janela": "5m",
+          "variacao_pct": -0.1044088185294445
+        },
+        {
+          "janela": "15m",
+          "variacao_pct": 0.04015723789594361
+        },
+        {
+          "janela": "30m",
+          "variacao_pct": -0.14523534372365976
+        },
+        {
+          "janela": "1h",
+          "variacao_pct": -0.12471053324349946
+        },
+        {
+          "janela": "4h",
+          "variacao_pct": -0.7986828425970094
+        },
+        {
+          "janela": "24h",
+          "variacao_pct": 5.38441631454718
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "id": "fed",
+      "nome": "FED",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:35Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "sec",
+      "nome": "SEC",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:36Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "coindesk",
+      "nome": "CoinDesk",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:59:40Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "trump",
+      "nome": "Donald Trump",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:59:46Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bls-cpi",
+      "nome": "Bureau of Labor Statistics (BLS)",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-11T04:49:45Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bls-ppi",
+      "nome": "Bureau of Labor Statistics (BLS)",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-18T15:15:43Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bls-payroll",
+      "nome": "Bureau of Labor Statistics (BLS)",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-11T04:49:45Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "tesouro",
+      "nome": "Tesouro dos EUA",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:36Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "casa-branca",
+      "nome": "Casa Branca",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:39Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cftc",
+      "nome": "CFTC",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:39Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "occ",
+      "nome": "OCC",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:39Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "theblock",
+      "nome": "The Block",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:40Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-da-inglaterra",
+      "nome": "Banco da Inglaterra",
+      "pais": "GB",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:40Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fca",
+      "nome": "FCA",
+      "pais": "GB",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:40Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-popular-da-china",
+      "nome": "Banco Popular da China",
+      "pais": "CN",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:58:27Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-do-japao",
+      "nome": "Banco do Japão",
+      "pais": "JP",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:40Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fsa-japao",
+      "nome": "FSA do Japão",
+      "pais": "JP",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:41Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bce",
+      "nome": "Banco Central Europeu",
+      "pais": "DE",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:41Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-nacional-suico",
+      "nome": "Banco Nacional Suíço",
+      "pais": "CH",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:42Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "finma",
+      "nome": "FINMA",
+      "pais": "CH",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:43Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "hkma",
+      "nome": "HKMA",
+      "pais": "HK",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:44Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "sfc-hong-kong",
+      "nome": "SFC de Hong Kong",
+      "pais": "HK",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:45Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fsca",
+      "nome": "FSCA",
+      "pais": "ZA",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:59:58Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banxico",
+      "nome": "Banxico",
+      "pais": "MX",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:59:59Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fsc-coreia",
+      "nome": "FSC da Coreia",
+      "pais": "KR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:14Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-central-do-brasil",
+      "nome": "Banco Central do Brasil",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:59:37Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cvm",
+      "nome": "CVM",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:18Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-do-canada",
+      "nome": "Banco do Canadá",
+      "pais": "CA",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:59:40Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "osc",
+      "nome": "OSC",
+      "pais": "CA",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:18Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "rba",
+      "nome": "RBA",
+      "pais": "AU",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:01Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "asic",
+      "nome": "ASIC",
+      "pais": "AU",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:02Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "rbi",
+      "nome": "RBI",
+      "pais": "IN",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:02Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "vara",
+      "nome": "VARA",
+      "pais": "AE",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:55:25Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "amf",
+      "nome": "AMF",
+      "pais": "FR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:06Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-da-russia",
+      "nome": "Banco da Rússia",
+      "pais": "RU",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:08Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "tcmb",
+      "nome": "Banco Central da Turquia",
+      "pais": "TR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:09Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bcra",
+      "nome": "BCRA",
+      "pais": "AR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:56:01Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cnv-argentina",
+      "nome": "CNV",
+      "pais": "AR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:56:01Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bcr-el-salvador",
+      "nome": "Banco Central de Reserva de El Salvador",
+      "pais": "SV",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:10Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cnad",
+      "nome": "CNAD",
+      "pais": "SV",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:55:25Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "riksbank",
+      "nome": "Riksbank",
+      "pais": "SE",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:55:26Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "norges-bank",
+      "nome": "Norges Bank",
+      "pais": "NO",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:11Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "mas",
+      "nome": "MAS",
+      "pais": "SG",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:55:30Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-de-israel",
+      "nome": "Banco de Israel",
+      "pais": "IL",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:57:58Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "rbnz",
+      "nome": "RBNZ",
+      "pais": "NZ",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:58:04Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "consob",
+      "nome": "CONSOB",
+      "pais": "IT",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:58:08Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "sec-tailandia",
+      "nome": "SEC da Tailândia",
+      "pais": "TH",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:58:13Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-central-do-chile",
+      "nome": "Banco Central do Chile",
+      "pais": "CL",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:58:44Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "afsa",
+      "nome": "AFSA",
+      "pais": "KZ",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:19Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "dfsa",
+      "nome": "DFSA",
+      "pais": "AE",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:56:01Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-central-da-irlanda",
+      "nome": "Banco Central da Irlanda",
+      "pais": "IE",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:56:07Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cnb",
+      "nome": "Banco Nacional Tcheco",
+      "pais": "CZ",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:20Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fsa-seychelles",
+      "nome": "FSA de Seychelles",
+      "pais": "SC",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:56:28Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "napp-uzbequistao",
+      "nome": "NAPP do Uzbequistão",
+      "pais": "UZ",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:56:58Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fi-estonia",
+      "nome": "Finantsinspektsioon",
+      "pais": "EE",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:58:47Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "nbg-georgia",
+      "nome": "Banco Nacional da Geórgia",
+      "pais": "GE",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:57:00Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cba-armenia",
+      "nome": "Banco Central da Armênia",
+      "pais": "AM",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:57:05Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bon-namibia",
+      "nome": "Banco da Namíbia",
+      "pais": "NA",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:58:49Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bceao",
+      "nome": "BCEAO",
+      "pais": "SN",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:57:08Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "esma",
+      "nome": "ESMA",
+      "pais": "FR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:21Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-da-lituania",
+      "nome": "Banco da Lituânia",
+      "pais": "LT",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:21Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "eba",
+      "nome": "EBA",
+      "pais": "FR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:57:09Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "amla",
+      "nome": "AMLA",
+      "pais": "DE",
+      "ultima_consulta": {
+        "instante": "2026-12-19T11:57:10Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "binance-anuncios",
+      "nome": "Binance",
+      "pais": null,
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:26Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "livecoins",
+      "nome": "Livecoins",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:32Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "portal-do-bitcoin",
+      "nome": "Portal do Bitcoin",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:33Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "receita-federal",
+      "nome": "Receita Federal",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-19T12:00:33Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bafin",
+      "nome": "BaFin",
+      "pais": "DE",
+      "ultima_consulta": null
+    },
+    {
+      "id": "banco-da-coreia",
+      "nome": "Banco da Coreia",
+      "pais": "KR",
+      "ultima_consulta": null
+    },
+    {
+      "id": "bis",
+      "nome": "BIS",
+      "pais": "CH",
+      "ultima_consulta": null
+    },
+    {
+      "id": "fsb",
+      "nome": "FSB",
+      "pais": "CH",
+      "ultima_consulta": null
+    },
+    {
+      "id": "comissao-europeia-financas",
+      "nome": "Comissão Europeia",
+      "pais": "BE",
+      "ultima_consulta": null
+    },
+    {
+      "id": "nssmc",
+      "nome": "NSSMC",
+      "pais": "UA",
+      "ultima_consulta": null
+    },
+    {
+      "id": "sec-nigeria",
+      "nome": "SEC da Nigéria",
+      "pais": "NG",
+      "ultima_consulta": null
+    },
+    {
+      "id": "banco-nacional-do-cazaquistao",
+      "nome": "Banco Nacional do Cazaquistão",
+      "pais": "KZ",
+      "ultima_consulta": null
+    },
+    {
+      "id": "cnmv",
+      "nome": "CNMV",
+      "pais": "ES",
+      "ultima_consulta": null
+    },
+    {
+      "id": "austrac",
+      "nome": "AUSTRAC",
+      "pais": "AU",
+      "ultima_consulta": null
+    },
+    {
+      "id": "bitcoin-magazine",
+      "nome": "Bitcoin Magazine",
+      "pais": "US",
+      "ultima_consulta": null
+    },
+    {
+      "id": "decrypt",
+      "nome": "Decrypt",
+      "pais": "US",
+      "ultima_consulta": null
+    },
+    {
+      "id": "criptonoticias",
+      "nome": "CriptoNoticias",
+      "pais": "AR",
+      "ultima_consulta": null
+    },
+    {
+      "id": "forklog",
+      "nome": "ForkLog",
+      "pais": "RU",
+      "ultima_consulta": null
+    },
+    {
+      "id": "bits-media",
+      "nome": "Bits.media",
+      "pais": "RU",
+      "ultima_consulta": null
+    },
+    {
+      "id": "btchaber",
+      "nome": "BTC Haber",
+      "pais": "TR",
+      "ultima_consulta": null
+    },
+    {
+      "id": "cryptoast",
+      "nome": "Cryptoast",
+      "pais": "FR",
+      "ultima_consulta": null
+    },
+    {
+      "id": "btc-echo",
+      "nome": "BTC-Echo",
+      "pais": "DE",
+      "ultima_consulta": null
+    },
+    {
+      "id": "bit2me-news",
+      "nome": "Bit2Me News",
+      "pais": "ES",
+      "ultima_consulta": null
+    },
+    {
+      "id": "criptovaluta",
+      "nome": "Criptovaluta.it",
+      "pais": "IT",
+      "ultima_consulta": null
+    },
+    {
+      "id": "coinpost",
+      "nome": "CoinPost",
+      "pais": "JP",
+      "ultima_consulta": null
+    },
+    {
+      "id": "digitalasset",
+      "nome": "Digital Asset",
+      "pais": "KR",
+      "ultima_consulta": null
+    },
+    {
+      "id": "blockhead",
+      "nome": "Blockhead",
+      "pais": "SG",
+      "ultima_consulta": null
+    }
+  ]
+}
