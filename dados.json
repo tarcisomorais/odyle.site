@@ -1,0 +1,953 @@
+{
+  "gerado_em": "2026-12-26T17:10:20Z",
+  "fatos": [],
+  "vale_saber": [],
+  "so_no_site": [],
+  "fontes": [
+    {
+      "id": "fed",
+      "nome": "FED",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:14Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "sec",
+      "nome": "SEC",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:15Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "coindesk",
+      "nome": "CoinDesk",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:14Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "trump",
+      "nome": "Donald Trump",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:15Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bls-cpi",
+      "nome": "Bureau of Labor Statistics (BLS)",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-11T04:49:45Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bls-ppi",
+      "nome": "Bureau of Labor Statistics (BLS)",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-18T15:15:43Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bls-payroll",
+      "nome": "Bureau of Labor Statistics (BLS)",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-11T04:49:45Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bea",
+      "nome": "Bureau of Economic Analysis (BEA)",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:15Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "census",
+      "nome": "Census Bureau dos EUA",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:15Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "dol-seguro-desemprego",
+      "nome": "Departamento do Trabalho dos EUA",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:16Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "tesouro",
+      "nome": "Tesouro dos EUA",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:16Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "casa-branca",
+      "nome": "Casa Branca",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cftc",
+      "nome": "CFTC",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "occ",
+      "nome": "OCC",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "theblock",
+      "nome": "The Block",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-da-inglaterra",
+      "nome": "Banco da Inglaterra",
+      "pais": "GB",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fca",
+      "nome": "FCA",
+      "pais": "GB",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-popular-da-china",
+      "nome": "Banco Popular da China",
+      "pais": "CN",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-do-japao",
+      "nome": "Banco do Japão",
+      "pais": "JP",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fsa-japao",
+      "nome": "FSA do Japão",
+      "pais": "JP",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bce",
+      "nome": "Banco Central Europeu",
+      "pais": "DE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-nacional-suico",
+      "nome": "Banco Nacional Suíço",
+      "pais": "CH",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:17Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "finma",
+      "nome": "FINMA",
+      "pais": "CH",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:18Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "hkma",
+      "nome": "HKMA",
+      "pais": "HK",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:18Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "sfc-hong-kong",
+      "nome": "SFC de Hong Kong",
+      "pais": "HK",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:18Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fsca",
+      "nome": "FSCA",
+      "pais": "ZA",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:18Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banxico",
+      "nome": "Banxico",
+      "pais": "MX",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:18Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fsc-coreia",
+      "nome": "FSC da Coreia",
+      "pais": "KR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:18Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-central-do-brasil",
+      "nome": "Banco Central do Brasil",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:19Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cvm",
+      "nome": "CVM",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:18Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-do-canada",
+      "nome": "Banco do Canadá",
+      "pais": "CA",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:19Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "osc",
+      "nome": "OSC",
+      "pais": "CA",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:19Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "rba",
+      "nome": "RBA",
+      "pais": "AU",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:20Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "asic",
+      "nome": "ASIC",
+      "pais": "AU",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:19Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "rbi",
+      "nome": "RBI",
+      "pais": "IN",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:19Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "vara",
+      "nome": "VARA",
+      "pais": "AE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:19Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "amf",
+      "nome": "AMF",
+      "pais": "FR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:21Z",
+        "ok": false
+      }
+    },
+    {
+      "id": "banco-da-russia",
+      "nome": "Banco da Rússia",
+      "pais": "RU",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:20Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "tcmb",
+      "nome": "Banco Central da Turquia",
+      "pais": "TR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:20Z",
+        "ok": false
+      }
+    },
+    {
+      "id": "bcra",
+      "nome": "BCRA",
+      "pais": "AR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:20Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cnv-argentina",
+      "nome": "CNV",
+      "pais": "AR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:20Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bcr-el-salvador",
+      "nome": "Banco Central de Reserva de El Salvador",
+      "pais": "SV",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:20Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cnad",
+      "nome": "CNAD",
+      "pais": "SV",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:20Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "riksbank",
+      "nome": "Riksbank",
+      "pais": "SE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:21Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "norges-bank",
+      "nome": "Norges Bank",
+      "pais": "NO",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:21Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "mas",
+      "nome": "MAS",
+      "pais": "SG",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:21Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-de-israel",
+      "nome": "Banco de Israel",
+      "pais": "IL",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:21Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "rbnz",
+      "nome": "RBNZ",
+      "pais": "NZ",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:21Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "consob",
+      "nome": "CONSOB",
+      "pais": "IT",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:21Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "sec-tailandia",
+      "nome": "SEC da Tailândia",
+      "pais": "TH",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:21Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-central-do-chile",
+      "nome": "Banco Central do Chile",
+      "pais": "CL",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:22Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "afsa",
+      "nome": "AFSA",
+      "pais": "KZ",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:22Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "dfsa",
+      "nome": "DFSA",
+      "pais": "AE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:22Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-central-da-irlanda",
+      "nome": "Banco Central da Irlanda",
+      "pais": "IE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:22Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cnb",
+      "nome": "Banco Nacional Tcheco",
+      "pais": "CZ",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:22Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fsa-seychelles",
+      "nome": "FSA de Seychelles",
+      "pais": "SC",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:22Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "napp-uzbequistao",
+      "nome": "NAPP do Uzbequistão",
+      "pais": "UZ",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:23Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fi-estonia",
+      "nome": "Finantsinspektsioon",
+      "pais": "EE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:23Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "nbg-georgia",
+      "nome": "Banco Nacional da Geórgia",
+      "pais": "GE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:23Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cba-armenia",
+      "nome": "Banco Central da Armênia",
+      "pais": "AM",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:23Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bon-namibia",
+      "nome": "Banco da Namíbia",
+      "pais": "NA",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:23Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bceao",
+      "nome": "BCEAO",
+      "pais": "SN",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:23Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "esma",
+      "nome": "ESMA",
+      "pais": "FR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:23Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-da-lituania",
+      "nome": "Banco da Lituânia",
+      "pais": "LT",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:24Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "eba",
+      "nome": "EBA",
+      "pais": "FR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:24Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "amla",
+      "nome": "AMLA",
+      "pais": "DE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:24Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "binance-anuncios",
+      "nome": "Binance",
+      "pais": "AE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:24Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "livecoins",
+      "nome": "Livecoins",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:24Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "portal-do-bitcoin",
+      "nome": "Portal do Bitcoin",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:24Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "receita-federal",
+      "nome": "Receita Federal",
+      "pais": "BR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:24Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bafin",
+      "nome": "BaFin",
+      "pais": "DE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:25Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-da-coreia",
+      "nome": "Banco da Coreia",
+      "pais": "KR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:25Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bis",
+      "nome": "BIS",
+      "pais": "CH",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:25Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "fsb",
+      "nome": "FSB",
+      "pais": "CH",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:25Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "comissao-europeia-financas",
+      "nome": "Comissão Europeia",
+      "pais": "BE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:25Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "nssmc",
+      "nome": "NSSMC",
+      "pais": "UA",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:54:25Z",
+        "ok": false
+      }
+    },
+    {
+      "id": "sec-nigeria",
+      "nome": "SEC da Nigéria",
+      "pais": "NG",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:26Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "banco-nacional-do-cazaquistao",
+      "nome": "Banco Nacional do Cazaquistão",
+      "pais": "KZ",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:26Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cnmv",
+      "nome": "CNMV",
+      "pais": "ES",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:26Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "austrac",
+      "nome": "AUSTRAC",
+      "pais": "AU",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:26Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bitcoin-magazine",
+      "nome": "Bitcoin Magazine",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:26Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "decrypt",
+      "nome": "Decrypt",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:02Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "criptonoticias",
+      "nome": "CriptoNoticias",
+      "pais": "AR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:27Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "forklog",
+      "nome": "ForkLog",
+      "pais": "RU",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:27Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bits-media",
+      "nome": "Bits.media",
+      "pais": "RU",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:27Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "btchaber",
+      "nome": "BTC Haber",
+      "pais": "TR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:54:34Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cryptoast",
+      "nome": "Cryptoast",
+      "pais": "FR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:27Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "btc-echo",
+      "nome": "BTC-Echo",
+      "pais": "DE",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:27Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bit2me-news",
+      "nome": "Bit2Me News",
+      "pais": "ES",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:27Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "criptovaluta",
+      "nome": "Criptovaluta.it",
+      "pais": "IT",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:28Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "coinpost",
+      "nome": "CoinPost",
+      "pais": "JP",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:28Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "digitalasset",
+      "nome": "Digital Asset",
+      "pais": "KR",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:28Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "blockhead",
+      "nome": "Blockhead",
+      "pais": "SG",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:28Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "ethereum-magicians",
+      "nome": "Ethereum Magicians",
+      "pais": "CH",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:28Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "prnewswire-cripto",
+      "nome": "PR Newswire",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:28Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bullish",
+      "nome": "Bullish",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:28Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "sec-cartas-tm",
+      "nome": "SEC",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:29Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "globenewswire-bitcoin",
+      "nome": "GlobeNewswire",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:29Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "bsc-news",
+      "nome": "BSC News",
+      "pais": null,
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:29Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "tether",
+      "nome": "Tether",
+      "pais": "SV",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:29Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "edgar",
+      "nome": "SEC",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:31Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "gcaptain",
+      "nome": "gCaptain",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:29Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "cnbc-energia",
+      "nome": "CNBC",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:29Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "comando-central",
+      "nome": "Comando Central dos EUA",
+      "pais": "US",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:53:30Z",
+        "ok": true
+      }
+    },
+    {
+      "id": "siam-blockchain",
+      "nome": "Siam Blockchain",
+      "pais": "TH",
+      "ultima_consulta": {
+        "instante": "2026-12-23T20:55:30Z",
+        "ok": true
+      }
+    }
+  ]
+}

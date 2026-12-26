@@ -1,0 +1,1474 @@
+{
+  "gerado_em": "2026-12-26T17:10:20Z",
+  "semanas": [
+    {
+      "segunda": "2026-12-21",
+      "entradas": []
+    },
+    {
+      "segunda": "2026-12-28",
+      "entradas": [
+        {
+          "id": "norma-br-2027-01-01",
+          "tipo": "norma-br",
+          "nome": "Banco Central: saque de cripto acima de US$ 10 mil para carteira própria ou corretora no exterior passa a esperar 24 horas (Resolução BCB 584)",
+          "dia": "2027-01-01",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-01-04",
+      "entradas": [
+        {
+          "id": "payroll-20270108T1330Z",
+          "tipo": "payroll",
+          "nome": "Payroll de dezembro de 2026",
+          "dia": "2027-01-08",
+          "hora": "10:30",
+          "horario": "2027-01-08T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-01-11",
+      "entradas": [
+        {
+          "id": "sancao-br-2027-01-11",
+          "tipo": "sancao-br",
+          "nome": "Fim do prazo para o presidente sancionar ou vetar o PL 4932/2023, que separa os ativos dos clientes do patrimônio das corretoras de cripto",
+          "dia": "2027-01-11",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "cpi-20270113T1330Z",
+          "tipo": "cpi",
+          "nome": "CPI de dezembro de 2026",
+          "dia": "2027-01-13",
+          "hora": "10:30",
+          "horario": "2027-01-13T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20270114T1330Z",
+          "tipo": "ppi",
+          "nome": "PPI de dezembro de 2026",
+          "dia": "2027-01-14",
+          "hora": "10:30",
+          "horario": "2027-01-14T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "varejo-20270115T1330Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de dezembro de 2026",
+          "dia": "2027-01-15",
+          "hora": "10:30",
+          "horario": "2027-01-15T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-01-18",
+      "entradas": [
+        {
+          "id": "boj-2027-01-22",
+          "tipo": "boj",
+          "nome": "Decisão do Banco do Japão de 22/01/2027",
+          "dia": "2027-01-22",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-01-25",
+      "entradas": [
+        {
+          "id": "fomc-20270127T1900Z",
+          "tipo": "fomc",
+          "nome": "Decisão do FOMC de 27/01/2027",
+          "dia": "2027-01-27",
+          "hora": "16:00",
+          "horario": "2027-01-27T14:00:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pce-20270128T1330Z",
+          "tipo": "pce",
+          "nome": "PCE de dezembro de 2026",
+          "dia": "2027-01-28",
+          "hora": "10:30",
+          "horario": "2027-01-28T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20270128T1330Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 4º trimestre de 2026, 1ª estimativa",
+          "dia": "2027-01-28",
+          "hora": "10:30",
+          "horario": "2027-01-28T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-02-01",
+      "entradas": [
+        {
+          "id": "norma-br-2027-02-02",
+          "tipo": "norma-br",
+          "nome": "Banco Central: corretoras do país passam a trocar os dados de quem envia e de quem recebe cripto (Resolução BCB 520)",
+          "dia": "2027-02-02",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boe-20270204T1200Z",
+          "tipo": "boe",
+          "nome": "Decisão do Banco da Inglaterra de 04/02/2027",
+          "dia": "2027-02-04",
+          "hora": "09:00",
+          "horario": "2027-02-04T12:00:00+00:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "bce-20270204T1315Z",
+          "tipo": "bce",
+          "nome": "Decisão do BCE de 04/02/2027",
+          "dia": "2027-02-04",
+          "hora": "10:15",
+          "horario": "2027-02-04T14:15:00+01:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "payroll-20270205T1330Z",
+          "tipo": "payroll",
+          "nome": "Payroll de janeiro de 2027",
+          "dia": "2027-02-05",
+          "hora": "10:30",
+          "horario": "2027-02-05T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-02-08",
+      "entradas": [
+        {
+          "id": "cpi-20270211T1330Z",
+          "tipo": "cpi",
+          "nome": "CPI de janeiro de 2027",
+          "dia": "2027-02-11",
+          "hora": "10:30",
+          "horario": "2027-02-11T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20270212T1330Z",
+          "tipo": "ppi",
+          "nome": "PPI de janeiro de 2027",
+          "dia": "2027-02-12",
+          "hora": "10:30",
+          "horario": "2027-02-12T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-02-15",
+      "entradas": [
+        {
+          "id": "varejo-20270217T1330Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de janeiro de 2027",
+          "dia": "2027-02-17",
+          "hora": "10:30",
+          "horario": "2027-02-17T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-02-22",
+      "entradas": [
+        {
+          "id": "pce-20270225T1330Z",
+          "tipo": "pce",
+          "nome": "PCE de janeiro de 2027",
+          "dia": "2027-02-25",
+          "hora": "10:30",
+          "horario": "2027-02-25T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20270225T1330Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 4º trimestre de 2026, 2ª estimativa",
+          "dia": "2027-02-25",
+          "hora": "10:30",
+          "horario": "2027-02-25T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-03-01",
+      "entradas": [
+        {
+          "id": "payroll-20270305T1330Z",
+          "tipo": "payroll",
+          "nome": "Payroll de fevereiro de 2027",
+          "dia": "2027-03-05",
+          "hora": "10:30",
+          "horario": "2027-03-05T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-03-08",
+      "entradas": [
+        {
+          "id": "cpi-20270310T1330Z",
+          "tipo": "cpi",
+          "nome": "CPI de fevereiro de 2027",
+          "dia": "2027-03-10",
+          "hora": "10:30",
+          "horario": "2027-03-10T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20270312T1330Z",
+          "tipo": "ppi",
+          "nome": "PPI de fevereiro de 2027",
+          "dia": "2027-03-12",
+          "hora": "10:30",
+          "horario": "2027-03-12T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-03-15",
+      "entradas": [
+        {
+          "id": "varejo-20270316T1230Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de fevereiro de 2027",
+          "dia": "2027-03-16",
+          "hora": "09:30",
+          "horario": "2027-03-16T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "fomc-20270317T1800Z",
+          "tipo": "fomc",
+          "nome": "Decisão do FOMC de 17/03/2027",
+          "dia": "2027-03-17",
+          "hora": "15:00",
+          "horario": "2027-03-17T14:00:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boj-2027-03-18",
+          "tipo": "boj",
+          "nome": "Decisão do Banco do Japão de 18/03/2027",
+          "dia": "2027-03-18",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boe-20270318T1200Z",
+          "tipo": "boe",
+          "nome": "Decisão do Banco da Inglaterra de 18/03/2027",
+          "dia": "2027-03-18",
+          "hora": "09:00",
+          "horario": "2027-03-18T12:00:00+00:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "bce-20270318T1315Z",
+          "tipo": "bce",
+          "nome": "Decisão do BCE de 18/03/2027",
+          "dia": "2027-03-18",
+          "hora": "10:15",
+          "horario": "2027-03-18T14:15:00+01:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-03-22",
+      "entradas": [
+        {
+          "id": "opcoes-20270326T0800Z",
+          "tipo": "opcoes",
+          "nome": "Vencimento trimestral de opções de Bitcoin de março de 2027",
+          "dia": "2027-03-26",
+          "hora": "05:00",
+          "horario": "2027-03-26T08:00:00+00:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-03-29",
+      "entradas": [
+        {
+          "id": "pce-20270331T1230Z",
+          "tipo": "pce",
+          "nome": "PCE de fevereiro de 2027",
+          "dia": "2027-03-31",
+          "hora": "09:30",
+          "horario": "2027-03-31T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20270331T1230Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 4º trimestre de 2026, 3ª estimativa",
+          "dia": "2027-03-31",
+          "hora": "09:30",
+          "horario": "2027-03-31T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "payroll-20270402T1230Z",
+          "tipo": "payroll",
+          "nome": "Payroll de março de 2027",
+          "dia": "2027-04-02",
+          "hora": "09:30",
+          "horario": "2027-04-02T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-04-05",
+      "entradas": []
+    },
+    {
+      "segunda": "2027-04-12",
+      "entradas": [
+        {
+          "id": "cpi-20270413T1230Z",
+          "tipo": "cpi",
+          "nome": "CPI de março de 2027",
+          "dia": "2027-04-13",
+          "hora": "09:30",
+          "horario": "2027-04-13T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20270414T1230Z",
+          "tipo": "ppi",
+          "nome": "PPI de março de 2027",
+          "dia": "2027-04-14",
+          "hora": "09:30",
+          "horario": "2027-04-14T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "varejo-20270416T1230Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de março de 2027",
+          "dia": "2027-04-16",
+          "hora": "09:30",
+          "horario": "2027-04-16T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-04-19",
+      "entradas": []
+    },
+    {
+      "segunda": "2027-04-26",
+      "entradas": [
+        {
+          "id": "boj-2027-04-28",
+          "tipo": "boj",
+          "nome": "Decisão do Banco do Japão de 28/04/2027",
+          "dia": "2027-04-28",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "fomc-20270428T1800Z",
+          "tipo": "fomc",
+          "nome": "Decisão do FOMC de 28/04/2027",
+          "dia": "2027-04-28",
+          "hora": "15:00",
+          "horario": "2027-04-28T14:00:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boe-20270429T1100Z",
+          "tipo": "boe",
+          "nome": "Decisão do Banco da Inglaterra de 29/04/2027",
+          "dia": "2027-04-29",
+          "hora": "08:00",
+          "horario": "2027-04-29T12:00:00+01:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "bce-20270429T1215Z",
+          "tipo": "bce",
+          "nome": "Decisão do BCE de 29/04/2027",
+          "dia": "2027-04-29",
+          "hora": "09:15",
+          "horario": "2027-04-29T14:15:00+02:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pce-20270429T1230Z",
+          "tipo": "pce",
+          "nome": "PCE de março de 2027",
+          "dia": "2027-04-29",
+          "hora": "09:30",
+          "horario": "2027-04-29T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20270429T1230Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 1º trimestre de 2027, 1ª estimativa",
+          "dia": "2027-04-29",
+          "hora": "09:30",
+          "horario": "2027-04-29T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-05-03",
+      "entradas": [
+        {
+          "id": "payroll-20270507T1230Z",
+          "tipo": "payroll",
+          "nome": "Payroll de abril de 2027",
+          "dia": "2027-05-07",
+          "hora": "09:30",
+          "horario": "2027-05-07T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-05-10",
+      "entradas": [
+        {
+          "id": "cpi-20270512T1230Z",
+          "tipo": "cpi",
+          "nome": "CPI de abril de 2027",
+          "dia": "2027-05-12",
+          "hora": "09:30",
+          "horario": "2027-05-12T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20270513T1230Z",
+          "tipo": "ppi",
+          "nome": "PPI de abril de 2027",
+          "dia": "2027-05-13",
+          "hora": "09:30",
+          "horario": "2027-05-13T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "varejo-20270514T1230Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de abril de 2027",
+          "dia": "2027-05-14",
+          "hora": "09:30",
+          "horario": "2027-05-14T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-05-17",
+      "entradas": []
+    },
+    {
+      "segunda": "2027-05-24",
+      "entradas": [
+        {
+          "id": "pce-20270527T1230Z",
+          "tipo": "pce",
+          "nome": "PCE de abril de 2027",
+          "dia": "2027-05-27",
+          "hora": "09:30",
+          "horario": "2027-05-27T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20270527T1230Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 1º trimestre de 2027, 2ª estimativa",
+          "dia": "2027-05-27",
+          "hora": "09:30",
+          "horario": "2027-05-27T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-05-31",
+      "entradas": [
+        {
+          "id": "payroll-20270604T1230Z",
+          "tipo": "payroll",
+          "nome": "Payroll de maio de 2027",
+          "dia": "2027-06-04",
+          "hora": "09:30",
+          "horario": "2027-06-04T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-06-07",
+      "entradas": [
+        {
+          "id": "fomc-20270609T1800Z",
+          "tipo": "fomc",
+          "nome": "Decisão do FOMC de 09/06/2027",
+          "dia": "2027-06-09",
+          "hora": "15:00",
+          "horario": "2027-06-09T14:00:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "bce-20270610T1215Z",
+          "tipo": "bce",
+          "nome": "Decisão do BCE de 10/06/2027",
+          "dia": "2027-06-10",
+          "hora": "09:15",
+          "horario": "2027-06-10T14:15:00+02:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "cpi-20270610T1230Z",
+          "tipo": "cpi",
+          "nome": "CPI de maio de 2027",
+          "dia": "2027-06-10",
+          "hora": "09:30",
+          "horario": "2027-06-10T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boj-2027-06-11",
+          "tipo": "boj",
+          "nome": "Decisão do Banco do Japão de 11/06/2027",
+          "dia": "2027-06-11",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20270611T1230Z",
+          "tipo": "ppi",
+          "nome": "PPI de maio de 2027",
+          "dia": "2027-06-11",
+          "hora": "09:30",
+          "horario": "2027-06-11T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-06-14",
+      "entradas": [
+        {
+          "id": "varejo-20270616T1230Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de maio de 2027",
+          "dia": "2027-06-16",
+          "hora": "09:30",
+          "horario": "2027-06-16T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boe-20270617T1100Z",
+          "tipo": "boe",
+          "nome": "Decisão do Banco da Inglaterra de 17/06/2027",
+          "dia": "2027-06-17",
+          "hora": "08:00",
+          "horario": "2027-06-17T12:00:00+01:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-06-21",
+      "entradas": [
+        {
+          "id": "opcoes-20270625T0800Z",
+          "tipo": "opcoes",
+          "nome": "Vencimento trimestral de opções de Bitcoin de junho de 2027",
+          "dia": "2027-06-25",
+          "hora": "05:00",
+          "horario": "2027-06-25T08:00:00+00:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pce-20270625T1230Z",
+          "tipo": "pce",
+          "nome": "PCE de maio de 2027",
+          "dia": "2027-06-25",
+          "hora": "09:30",
+          "horario": "2027-06-25T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20270625T1230Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 1º trimestre de 2027, 3ª estimativa",
+          "dia": "2027-06-25",
+          "hora": "09:30",
+          "horario": "2027-06-25T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-06-28",
+      "entradas": [
+        {
+          "id": "payroll-20270702T1230Z",
+          "tipo": "payroll",
+          "nome": "Payroll de junho de 2027",
+          "dia": "2027-07-02",
+          "hora": "09:30",
+          "horario": "2027-07-02T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-07-05",
+      "entradas": []
+    },
+    {
+      "segunda": "2027-07-12",
+      "entradas": [
+        {
+          "id": "cpi-20270714T1230Z",
+          "tipo": "cpi",
+          "nome": "CPI de junho de 2027",
+          "dia": "2027-07-14",
+          "hora": "09:30",
+          "horario": "2027-07-14T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20270715T1230Z",
+          "tipo": "ppi",
+          "nome": "PPI de junho de 2027",
+          "dia": "2027-07-15",
+          "hora": "09:30",
+          "horario": "2027-07-15T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "varejo-20270716T1230Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de junho de 2027",
+          "dia": "2027-07-16",
+          "hora": "09:30",
+          "horario": "2027-07-16T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-07-19",
+      "entradas": [
+        {
+          "id": "boj-2027-07-22",
+          "tipo": "boj",
+          "nome": "Decisão do Banco do Japão de 22/07/2027",
+          "dia": "2027-07-22",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "bce-20270722T1215Z",
+          "tipo": "bce",
+          "nome": "Decisão do BCE de 22/07/2027",
+          "dia": "2027-07-22",
+          "hora": "09:15",
+          "horario": "2027-07-22T14:15:00+02:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-07-26",
+      "entradas": [
+        {
+          "id": "fomc-20270728T1800Z",
+          "tipo": "fomc",
+          "nome": "Decisão do FOMC de 28/07/2027",
+          "dia": "2027-07-28",
+          "hora": "15:00",
+          "horario": "2027-07-28T14:00:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boe-20270729T1100Z",
+          "tipo": "boe",
+          "nome": "Decisão do Banco da Inglaterra de 29/07/2027",
+          "dia": "2027-07-29",
+          "hora": "08:00",
+          "horario": "2027-07-29T12:00:00+01:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pce-20270729T1230Z",
+          "tipo": "pce",
+          "nome": "PCE de junho de 2027",
+          "dia": "2027-07-29",
+          "hora": "09:30",
+          "horario": "2027-07-29T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20270729T1230Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 2º trimestre de 2027, 1ª estimativa",
+          "dia": "2027-07-29",
+          "hora": "09:30",
+          "horario": "2027-07-29T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-08-02",
+      "entradas": [
+        {
+          "id": "payroll-20270806T1230Z",
+          "tipo": "payroll",
+          "nome": "Payroll de julho de 2027",
+          "dia": "2027-08-06",
+          "hora": "09:30",
+          "horario": "2027-08-06T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-08-09",
+      "entradas": [
+        {
+          "id": "ppi-20270810T1230Z",
+          "tipo": "ppi",
+          "nome": "PPI de julho de 2027",
+          "dia": "2027-08-10",
+          "hora": "09:30",
+          "horario": "2027-08-10T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "cpi-20270811T1230Z",
+          "tipo": "cpi",
+          "nome": "CPI de julho de 2027",
+          "dia": "2027-08-11",
+          "hora": "09:30",
+          "horario": "2027-08-11T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-08-16",
+      "entradas": [
+        {
+          "id": "varejo-20270816T1230Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de julho de 2027",
+          "dia": "2027-08-16",
+          "hora": "09:30",
+          "horario": "2027-08-16T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-08-23",
+      "entradas": [
+        {
+          "id": "pce-20270825T1230Z",
+          "tipo": "pce",
+          "nome": "PCE de julho de 2027",
+          "dia": "2027-08-25",
+          "hora": "09:30",
+          "horario": "2027-08-25T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20270825T1230Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 2º trimestre de 2027, 2ª estimativa",
+          "dia": "2027-08-25",
+          "hora": "09:30",
+          "horario": "2027-08-25T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-08-30",
+      "entradas": [
+        {
+          "id": "payroll-20270903T1230Z",
+          "tipo": "payroll",
+          "nome": "Payroll de agosto de 2027",
+          "dia": "2027-09-03",
+          "hora": "09:30",
+          "horario": "2027-09-03T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-09-06",
+      "entradas": [
+        {
+          "id": "bce-20270909T1215Z",
+          "tipo": "bce",
+          "nome": "Decisão do BCE de 09/09/2027",
+          "dia": "2027-09-09",
+          "hora": "09:15",
+          "horario": "2027-09-09T14:15:00+02:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20270910T1230Z",
+          "tipo": "ppi",
+          "nome": "PPI de agosto de 2027",
+          "dia": "2027-09-10",
+          "hora": "09:30",
+          "horario": "2027-09-10T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-09-13",
+      "entradas": [
+        {
+          "id": "cpi-20270914T1230Z",
+          "tipo": "cpi",
+          "nome": "CPI de agosto de 2027",
+          "dia": "2027-09-14",
+          "hora": "09:30",
+          "horario": "2027-09-14T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "fomc-20270915T1800Z",
+          "tipo": "fomc",
+          "nome": "Decisão do FOMC de 15/09/2027",
+          "dia": "2027-09-15",
+          "hora": "15:00",
+          "horario": "2027-09-15T14:00:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boe-20270916T1100Z",
+          "tipo": "boe",
+          "nome": "Decisão do Banco da Inglaterra de 16/09/2027",
+          "dia": "2027-09-16",
+          "hora": "08:00",
+          "horario": "2027-09-16T12:00:00+01:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "varejo-20270916T1230Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de agosto de 2027",
+          "dia": "2027-09-16",
+          "hora": "09:30",
+          "horario": "2027-09-16T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-09-20",
+      "entradas": [
+        {
+          "id": "boj-2027-09-22",
+          "tipo": "boj",
+          "nome": "Decisão do Banco do Japão de 22/09/2027",
+          "dia": "2027-09-22",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "opcoes-20270924T0800Z",
+          "tipo": "opcoes",
+          "nome": "Vencimento trimestral de opções de Bitcoin de setembro de 2027",
+          "dia": "2027-09-24",
+          "hora": "05:00",
+          "horario": "2027-09-24T08:00:00+00:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-09-27",
+      "entradas": [
+        {
+          "id": "pce-20270930T1230Z",
+          "tipo": "pce",
+          "nome": "PCE de agosto de 2027",
+          "dia": "2027-09-30",
+          "hora": "09:30",
+          "horario": "2027-09-30T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20270930T1230Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 2º trimestre de 2027, 3ª estimativa",
+          "dia": "2027-09-30",
+          "hora": "09:30",
+          "horario": "2027-09-30T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-10-04",
+      "entradas": [
+        {
+          "id": "payroll-20271008T1230Z",
+          "tipo": "payroll",
+          "nome": "Payroll de setembro de 2027",
+          "dia": "2027-10-08",
+          "hora": "09:30",
+          "horario": "2027-10-08T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-10-11",
+      "entradas": [
+        {
+          "id": "cpi-20271014T1230Z",
+          "tipo": "cpi",
+          "nome": "CPI de setembro de 2027",
+          "dia": "2027-10-14",
+          "hora": "09:30",
+          "horario": "2027-10-14T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20271015T1230Z",
+          "tipo": "ppi",
+          "nome": "PPI de setembro de 2027",
+          "dia": "2027-10-15",
+          "hora": "09:30",
+          "horario": "2027-10-15T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "varejo-20271015T1230Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de setembro de 2027",
+          "dia": "2027-10-15",
+          "hora": "09:30",
+          "horario": "2027-10-15T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-10-18",
+      "entradas": []
+    },
+    {
+      "segunda": "2027-10-25",
+      "entradas": [
+        {
+          "id": "fomc-20271027T1800Z",
+          "tipo": "fomc",
+          "nome": "Decisão do FOMC de 27/10/2027",
+          "dia": "2027-10-27",
+          "hora": "15:00",
+          "horario": "2027-10-27T14:00:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "bce-20271028T1215Z",
+          "tipo": "bce",
+          "nome": "Decisão do BCE de 28/10/2027",
+          "dia": "2027-10-28",
+          "hora": "09:15",
+          "horario": "2027-10-28T14:15:00+02:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pce-20271028T1230Z",
+          "tipo": "pce",
+          "nome": "PCE de setembro de 2027",
+          "dia": "2027-10-28",
+          "hora": "09:30",
+          "horario": "2027-10-28T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20271028T1230Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 3º trimestre de 2027, 1ª estimativa",
+          "dia": "2027-10-28",
+          "hora": "09:30",
+          "horario": "2027-10-28T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boj-2027-10-29",
+          "tipo": "boj",
+          "nome": "Decisão do Banco do Japão de 29/10/2027",
+          "dia": "2027-10-29",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-11-01",
+      "entradas": [
+        {
+          "id": "boe-20271104T1200Z",
+          "tipo": "boe",
+          "nome": "Decisão do Banco da Inglaterra de 04/11/2027",
+          "dia": "2027-11-04",
+          "hora": "09:00",
+          "horario": "2027-11-04T12:00:00+00:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "payroll-20271105T1230Z",
+          "tipo": "payroll",
+          "nome": "Payroll de outubro de 2027",
+          "dia": "2027-11-05",
+          "hora": "09:30",
+          "horario": "2027-11-05T08:30:00-04:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-11-08",
+      "entradas": [
+        {
+          "id": "cpi-20271110T1330Z",
+          "tipo": "cpi",
+          "nome": "CPI de outubro de 2027",
+          "dia": "2027-11-10",
+          "hora": "10:30",
+          "horario": "2027-11-10T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "ppi-20271112T1330Z",
+          "tipo": "ppi",
+          "nome": "PPI de outubro de 2027",
+          "dia": "2027-11-12",
+          "hora": "10:30",
+          "horario": "2027-11-12T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-11-15",
+      "entradas": [
+        {
+          "id": "varejo-20271116T1330Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de outubro de 2027",
+          "dia": "2027-11-16",
+          "hora": "10:30",
+          "horario": "2027-11-16T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "fomc-20271117T1900Z",
+          "tipo": "fomc",
+          "nome": "Decisão do FOMC de 17/11/2027",
+          "dia": "2027-11-17",
+          "hora": "16:00",
+          "horario": "2027-11-17T14:00:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-11-22",
+      "entradas": [
+        {
+          "id": "pce-20271124T1330Z",
+          "tipo": "pce",
+          "nome": "PCE de outubro de 2027",
+          "dia": "2027-11-24",
+          "hora": "10:30",
+          "horario": "2027-11-24T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20271124T1330Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 3º trimestre de 2027, 2ª estimativa",
+          "dia": "2027-11-24",
+          "hora": "10:30",
+          "horario": "2027-11-24T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-11-29",
+      "entradas": [
+        {
+          "id": "payroll-20271203T1330Z",
+          "tipo": "payroll",
+          "nome": "Payroll de novembro de 2027",
+          "dia": "2027-12-03",
+          "hora": "10:30",
+          "horario": "2027-12-03T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-12-06",
+      "entradas": [
+        {
+          "id": "cpi-20271210T1330Z",
+          "tipo": "cpi",
+          "nome": "CPI de novembro de 2027",
+          "dia": "2027-12-10",
+          "hora": "10:30",
+          "horario": "2027-12-10T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-12-13",
+      "entradas": [
+        {
+          "id": "ppi-20271215T1330Z",
+          "tipo": "ppi",
+          "nome": "PPI de novembro de 2027",
+          "dia": "2027-12-15",
+          "hora": "10:30",
+          "horario": "2027-12-15T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "varejo-20271215T1330Z",
+          "tipo": "varejo",
+          "nome": "Vendas no varejo dos EUA de novembro de 2027",
+          "dia": "2027-12-15",
+          "hora": "10:30",
+          "horario": "2027-12-15T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boe-20271216T1200Z",
+          "tipo": "boe",
+          "nome": "Decisão do Banco da Inglaterra de 16/12/2027",
+          "dia": "2027-12-16",
+          "hora": "09:00",
+          "horario": "2027-12-16T12:00:00+00:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "bce-20271216T1315Z",
+          "tipo": "bce",
+          "nome": "Decisão do BCE de 16/12/2027",
+          "dia": "2027-12-16",
+          "hora": "10:15",
+          "horario": "2027-12-16T14:15:00+01:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "boj-2027-12-17",
+          "tipo": "boj",
+          "nome": "Decisão do Banco do Japão de 17/12/2027",
+          "dia": "2027-12-17",
+          "hora": null,
+          "horario": null,
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "segunda": "2027-12-20",
+      "entradas": [
+        {
+          "id": "pce-20271222T1330Z",
+          "tipo": "pce",
+          "nome": "PCE de novembro de 2027",
+          "dia": "2027-12-22",
+          "hora": "10:30",
+          "horario": "2027-12-22T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        },
+        {
+          "id": "pib-20271222T1330Z",
+          "tipo": "pib",
+          "nome": "PIB dos EUA, 3º trimestre de 2027, 3ª estimativa",
+          "dia": "2027-12-22",
+          "hora": "10:30",
+          "horario": "2027-12-22T08:30:00-05:00",
+          "previa": null,
+          "expectativa": null,
+          "resultado": null
+        }
+      ]
+    }
+  ]
+}
